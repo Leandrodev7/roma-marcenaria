@@ -1,9 +1,12 @@
-// Abre e fecha as dúvidas frequentes
+// Acordeão acessível das dúvidas frequentes.
 document.querySelectorAll(".duvida-botao").forEach(function (botao) {
   botao.addEventListener("click", function () {
-    var item = botao.parentElement;
-    var aberta = item.classList.toggle("aberta");
-    botao.setAttribute("aria-expanded", aberta);
-    botao.querySelector("span").textContent = aberta ? "−" : "+";
+    const respostaId = botao.getAttribute("aria-controls");
+    const resposta = document.getElementById(respostaId);
+    const aberta = botao.getAttribute("aria-expanded") === "true";
+
+    botao.setAttribute("aria-expanded", String(!aberta));
+    resposta.hidden = aberta;
+    botao.querySelector("span").textContent = aberta ? "+" : "−";
   });
 });
