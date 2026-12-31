@@ -1,34 +1,38 @@
-ROMA | Marcenaria sob medida
+# ROMA | Modelo demonstrativo de marcenaria
 
-Site modelo para empresas de marcenaria e móveis planejados. Desenvolvido com HTML, CSS e JavaScript, com estrutura pronta para adaptar ao nome, às fotos e aos contatos de cada cliente.
+Site demonstrativo feito com HTML, CSS e JavaScript para apresentar uma possível estrutura de página de uma marcenaria.
 
-O que tem
+**ROMA é uma marca fictícia.** Os textos, imagens, etapas, exemplos e informações são ilustrativos. O site não representa uma empresa real e não oferece produtos ou serviços.
 
-- Capa com foto e botão de orçamento
-- Projetos entregues apresentados em cards
-- Passo a passo do atendimento
-- Perguntas frequentes
-- Layout responsivo, adaptado para celulares
+## Demonstração
 
-Como ver
+https://roma-marcenaria.leandromassuquetto.workers.dev/
 
-"Acessar o site publicado" (https://roma-marcenaria.leandromassuquetto.workers.dev/)
+## Conteúdo
 
-Como adaptar para uma empresa
+- Apresentação do modelo
+- Galeria de referências visuais (não são obras entregues)
+- Etapas ilustrativas de um projeto
+- Dúvidas frequentes com respostas genéricas
+- Área de contato desativada para evitar direcionamento a um número de terceiros
 
-- Altere o nome e os textos no "index.html".
-- Substitua as fotos na pasta "img", mantendo os nomes dos arquivos quando necessário.
-- Configure o número de WhatsApp da empresa nos links "wa.me".
+## Como adaptar
 
-Tecnologias utilizadas
+Antes de qualquer uso comercial:
+
+1. Substitua a marca fictícia, textos e imagens por conteúdo autorizado.
+2. Informe endereço, área de atendimento e dados empresariais verdadeiros, se aplicável.
+3. Configure um número de WhatsApp sob controle da empresa e teste todos os links.
+4. Revise prazos, materiais, garantias, preços e condições contratuais com informações reais.
+5. Publique uma política de privacidade adequada ao tratamento de dados efetivamente realizado.
+6. Remova a indicação de demonstração somente depois de revisar e validar todo o conteúdo.
+
+## Tecnologias
 
 - HTML5
 - CSS3
 - JavaScript
 
-Créditos
+## Créditos
 
-- Desenvolvido por Leandro Massuquetto.
-- Fotos de bancos de imagens gratuitos, como Unsplash e Pexels.
-- ROMA é uma marca de demonstração, sem vínculo com uma empresa real.
-- Os contatos e botões de orçamento devem ser configurados para cada cliente antes do uso comercial.
+Desenvolvido por Leandro Massuquetto. As imagens de exemplo devem ser substituídas por fotografias próprias ou por imagens com licença compatível com o uso pretendido.

@@ -3,7 +3,9 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>ROMA | Marcenaria sob medida em Curitiba</title>
+    <meta name="description" content="Modelo demonstrativo de site para marcenarias e móveis planejados. Conteúdo, imagens e contatos ilustrativos." />
+    <meta name="robots" content="noindex, nofollow" />
+    <title>ROMA | Modelo demonstrativo de marcenaria</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -13,175 +15,143 @@
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
+    <a class="pular-conteudo" href="#conteudo">Pular para o conteúdo</a>
+    <div class="aviso-demo" role="note">
+      MODELO DEMONSTRATIVO · ROMA é uma marca fictícia. Textos, imagens, locais, prazos e condições são apenas exemplos.
+    </div>
+
     <header class="topo">
-      <a href="#inicio" class="logo"
-        >ROMA
-        <img
-          src="https://flagcdn.com/w40/it.png"
-          alt="Bandeira da Itália"
-          class="bandeira"
-      /></a>
-      <nav>
-        <a href="#projetos">Projetos</a>
-        <a href="#processo">Como funciona</a>
+      <a href="#inicio" class="logo" aria-label="ROMA, início">ROMA</a>
+      <nav aria-label="Navegação principal">
+        <a href="#projetos">Galeria</a>
+        <a href="#processo">Etapas</a>
         <a href="#duvidas">Dúvidas</a>
       </nav>
-      <a
-        href="https://wa.me/5541900000000?text=Ol%C3%A1%2C%20quero%20agendar%20uma%20visita"
-        class="botao botao-escuro"
-        target="_blank"
-        rel="noopener"
-        >Agendar visita</a
-      >
+      <a href="#contato" class="botao botao-escuro">Contato demonstrativo</a>
     </header>
 
-    <main>
+    <main id="conteudo">
       <section class="capa" id="inicio">
         <div class="capa-texto">
-          <h1>Móveis feitos para o seu espaço, do jeito que você vive nele.</h1>
+          <p class="sobretitulo">MARCENARIA · PROJETO · DESIGN</p>
+          <h1>Móveis pensados para aproveitar melhor cada espaço.</h1>
           <p>
-            Cozinhas e móveis sob medida, desenhados, fabricados e montados pela
-            nossa equipe em Curitiba.
+            Este é um exemplo de apresentação para uma empresa de marcenaria.
+            Personalize os textos, as imagens e as informações antes de usar o site comercialmente.
           </p>
-          <a
-            href="https://wa.me/5541900000000?text=Ol%C3%A1%2C%20quero%20um%20or%C3%A7amento"
-            class="botao botao-latao"
-            target="_blank"
-            rel="noopener"
-            >Pedir orçamento</a
-          >
+          <a href="#contato" class="botao botao-latao">Ver contato de demonstração</a>
         </div>
         <div
           class="capa-foto"
           role="img"
-          aria-label="Cozinha planejada com armários de madeira"
+          aria-label="Imagem ilustrativa de uma cozinha planejada"
         ></div>
       </section>
 
       <section class="secao" id="projetos">
-        <h2>Projetos entregues</h2>
+        <p class="sobretitulo">GALERIA ILUSTRATIVA</p>
+        <h2>Ideias para diferentes ambientes</h2>
+        <p class="introducao">
+          As imagens e descrições abaixo são referências visuais. Não representam obras entregues pela ROMA.
+        </p>
         <div class="cards">
           <article class="card">
-            <div
-              class="card-foto foto1"
-              role="img"
-              aria-label="Cozinha com janela para o jardim"
-            ></div>
-            <h3>Cozinha Batel</h3>
-            <p>
-              Armários claros, bancada contínua e janela aberta para o jardim.
-            </p>
+            <div class="card-foto foto1" role="img" aria-label="Imagem ilustrativa de cozinha clara"></div>
+            <h3>Cozinha contemporânea</h3>
+            <p>Uma composição clara, com linhas simples e aproveitamento de espaço.</p>
           </article>
           <article class="card">
-            <div
-              class="card-foto foto2"
-              role="img"
-              aria-label="Cozinha branca com bancada de apoio"
-            ></div>
-            <h3>Cozinha Água Verde</h3>
-            <p>
-              Armários brancos até o teto, revestimento escuro e bancada de
-              apoio.
-            </p>
+            <div class="card-foto foto2" role="img" aria-label="Imagem ilustrativa de cozinha com tons escuros"></div>
+            <h3>Contraste e funcionalidade</h3>
+            <p>Referência de combinação entre superfícies claras e detalhes escuros.</p>
           </article>
           <article class="card">
-            <div
-              class="card-foto foto3"
-              role="img"
-              aria-label="Cozinha com armários verdes"
-            ></div>
-            <h3>Cozinha Ecoville</h3>
-            <p>Armários verdes em U com prateleiras de madeira.</p>
+            <div class="card-foto foto3" role="img" aria-label="Imagem ilustrativa de cozinha verde e madeira"></div>
+            <h3>Verde e madeira</h3>
+            <p>Exemplo de paleta natural para um ambiente acolhedor.</p>
           </article>
         </div>
       </section>
 
       <section class="secao fundo-pedra" id="processo">
-        <h2>Como funciona</h2>
+        <p class="sobretitulo">ETAPAS DO SERVIÇO</p>
+        <h2>Como um projeto pode funcionar</h2>
+        <p class="introducao">
+          Fluxo ilustrativo. Cada empresa deve ajustar as etapas ao seu processo real.
+        </p>
         <ol class="passos">
           <li>
-            <strong>Visita e medição.</strong> Vamos até você, medimos o
-            ambiente e ouvimos o que você precisa.
+            <strong>Briefing e medição.</strong>
+            Entendimento das necessidades, conferência do ambiente e levantamento das medidas.
           </li>
           <li>
-            <strong>Projeto em 3D.</strong> Você vê o móvel pronto na tela antes
-            de qualquer corte.
+            <strong>Estudo e projeto.</strong>
+            Definição de materiais, medidas, acabamentos e apresentação visual para aprovação.
           </li>
           <li>
-            <strong>Fabricação.</strong> Produzimos na nossa oficina, com prazo
-            combinado por escrito.
+            <strong>Produção.</strong>
+            Fabricação após aprovação formal do projeto e definição das condições comerciais.
           </li>
           <li>
-            <strong>Montagem.</strong> Nossa equipe monta e deixa tudo limpo.
+            <strong>Instalação.</strong>
+            Entrega e montagem conforme escopo, cronograma e condições acordadas.
           </li>
         </ol>
       </section>
 
       <section class="secao" id="duvidas">
+        <p class="sobretitulo">INFORMAÇÕES</p>
         <h2>Dúvidas frequentes</h2>
         <div class="duvidas">
           <div class="duvida">
-            <button class="duvida-botao" aria-expanded="false">
+            <button class="duvida-botao" aria-expanded="false" aria-controls="resposta-prazo">
               Quanto tempo leva do projeto à montagem?
               <span aria-hidden="true">+</span>
             </button>
-            <div class="duvida-resposta">
-              <p>
-                Em média 40 dias úteis depois que o projeto é aprovado. O prazo
-                exato vai no contrato.
-              </p>
+            <div class="duvida-resposta" id="resposta-prazo" hidden>
+              <p>O prazo depende das dimensões, dos materiais, da complexidade e da agenda de produção. A empresa deve informar o prazo aplicável na proposta e no contrato.</p>
             </div>
           </div>
           <div class="duvida">
-            <button class="duvida-botao" aria-expanded="false">
+            <button class="duvida-botao" aria-expanded="false" aria-controls="resposta-3d">
               Posso ver o móvel antes de fabricar?
               <span aria-hidden="true">+</span>
             </button>
-            <div class="duvida-resposta">
-              <p>
-                Sim. Você recebe imagens em 3D e pode pedir ajustes antes da
-                produção.
-              </p>
+            <div class="duvida-resposta" id="resposta-3d" hidden>
+              <p>Isso depende do serviço oferecido pela empresa. Quando houver projeto em 3D ou desenho técnico, as condições e a quantidade de revisões devem ser combinadas antes da contratação.</p>
             </div>
           </div>
           <div class="duvida">
-            <button class="duvida-botao" aria-expanded="false">
-              Tem garantia? <span aria-hidden="true">+</span>
+            <button class="duvida-botao" aria-expanded="false" aria-controls="resposta-garantia">
+              Como funciona a garantia?
+              <span aria-hidden="true">+</span>
             </button>
-            <div class="duvida-resposta">
-              <p>
-                Garantia de 5 anos na estrutura e suporte para ferragens e
-                acabamentos.
-              </p>
+            <div class="duvida-resposta" id="resposta-garantia" hidden>
+              <p>Os prazos e as condições variam conforme o produto e a legislação aplicável. A empresa deve apresentar por escrito as condições de garantia, sem prometer um prazo fictício neste modelo.</p>
             </div>
           </div>
         </div>
       </section>
+
+      <section class="secao contato-demo" id="contato">
+        <p class="sobretitulo">ÁREA DE CONTATO</p>
+        <h2>Vamos conversar sobre seu projeto?</h2>
+        <p>
+          Este botão não inicia uma conversa. O número de WhatsApp deste modelo é fictício e foi removido para evitar que alguém entre em contato com terceiros por engano.
+        </p>
+        <p class="nota-demo">
+          Para adaptar o site, insira o número comercial autorizado no formato internacional e teste o link antes da publicação.
+        </p>
+        <span class="botao botao-desativado" aria-disabled="true">WhatsApp não configurado</span>
+      </section>
     </main>
 
     <footer class="rodape">
-      <h2>Vamos conversar sobre o seu projeto?</h2>
-      <p>Atendimento com hora marcada no nosso showroom ou na sua casa.</p>
-      <a
-        href="https://wa.me/5541900000000?text=Ol%C3%A1%2C%20vim%20pelo%20site%20e%20quero%20falar%20com%20um%20especialista"
-        class="botao botao-latao"
-        target="_blank"
-        rel="noopener"
-        >Falar pelo WhatsApp</a
-      >
-      <small
-        >&copy; 2026 ROMA Marcenaria. Site modelo para marcenarias e móveis
-        planejados.</small
-      >
+      <h2>ROMA · Modelo demonstrativo</h2>
+      <p>Projeto de exemplo para apresentação de um site de marcenaria.</p>
+      <small>© 2026 ROMA. Marca fictícia. Imagens e textos ilustrativos. Não representa uma empresa real nem oferece produtos ou serviços.</small>
     </footer>
 
     <script src="script.js"></script>
-    <!-- Cloudflare Web Analytics -->
-    <script
-      type="module"
-      src="https://static.cloudflareinsights.com/beacon.min.js"
-      data-cf-beacon='{"token": "65fe4bdfa3334d7fb939e7ac76924336"}'
-    ></script>
-    <!-- End Cloudflare Web Analytics -->
   </body>
 </html>
